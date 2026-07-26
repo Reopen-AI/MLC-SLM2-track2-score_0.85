@@ -1,0 +1,1 @@
+{"session_id":"demo_session","wav":"data/audio/demo.wav","audio_duration":4.0,"segments":[{"start":0.0,"end":1.5,"speaker":0,"text":"Hello, welcome."},{"start":1.8,"end":3.5,"speaker":1,"text":"Thank you."}]}

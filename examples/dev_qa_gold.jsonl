@@ -1,0 +1,1 @@
+{"session_id":"demo_session","path":"data/audio/demo.wav","questions":[{"question_id":"Q001","question_stem":"Which speaker greets the other speaker?","options":[{"label":"A","text":"Speaker 1"},{"label":"B","text":"Speaker 2"}],"correct_answer":"A"}]}
