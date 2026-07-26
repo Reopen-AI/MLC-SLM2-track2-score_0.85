@@ -2,6 +2,10 @@
 
 [English](README.md) | [简体中文](README_zh-CN.md)
 
+比赛地址:
+https://www.codabench.org/competitions/17172/#/results-tab
+最终得分：0.85，主办方回复论文没按他的要求，也不去复现我的代码，现将代码开源。
+
 本目录包含 MLC-SLM Track 2 的训练题生成、本地多模态推理、结果融合和开发集评测代码。核心模型为 Qwen3-Omni，推理通过本地 vLLM 完成。
 
 仓库只提交代码和无隐私的格式示例，不包含比赛数据、音频、评测问题、Task 1 预测、模型权重、API 密钥及运行产物。真实输入建议放在 `data/` 下，该目录默认被 Git 忽略。
